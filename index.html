@@ -97,17 +97,17 @@
 
         .actions {
             display: flex;
-            flex-direction: column;
             gap: 10px;
             margin-top: auto;
         }
 
         .btn {
+            flex: 1;
             display: flex;
             align-items: center;
             justify-content: center;
             gap: 6px;
-            padding: 10px 14px;
+            padding: 10px 12px;
             border-radius: 8px;
             text-decoration: none;
             font-size: 0.9rem;
@@ -128,31 +128,14 @@
             background-color: #7dd3fc;
         }
 
-        .py-group {
-            display: flex;
-            gap: 8px;
-        }
-
-        .btn-py-view {
-            flex: 1;
+        .btn-py {
             background-color: rgba(250, 204, 21, 0.12);
             color: var(--py-color);
             border: 1px solid rgba(250, 204, 21, 0.3);
         }
 
-        .btn-py-view:hover {
+        .btn-py:hover {
             background-color: rgba(250, 204, 21, 0.22);
-        }
-
-        .btn-py-dl {
-            background-color: rgba(255, 255, 255, 0.06);
-            color: var(--text-main);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            padding: 10px 14px;
-        }
-
-        .btn-py-dl:hover {
-            background-color: rgba(255, 255, 255, 0.14);
         }
 
         footer {
@@ -171,123 +154,91 @@
     </header>
 
     <main class="grid">
-        <!-- Лабораторная 1 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 01</span>
                 <div class="card-title">Лабораторная работа №1</div>
             </div>
             <div class="actions">
-                <a href="lab1.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab1.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab1.py" download="lab1.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab1.html" class="btn btn-html">Отчет</a>
+                <a href="lab1.py" download="lab1.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 2 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 02</span>
                 <div class="card-title">Лабораторная работа №2</div>
             </div>
             <div class="actions">
-                <a href="lab2.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab2.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab2.py" download="lab2.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab2.html" class="btn btn-html">Отчет</a>
+                <a href="lab2.py" download="lab2.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 3 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 03</span>
                 <div class="card-title">Лабораторная работа №3</div>
             </div>
             <div class="actions">
-                <a href="lab3.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab3.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab3.py" download="lab3.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab3.html" class="btn btn-html">Отчет</a>
+                <a href="lab3.py" download="lab3.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 4 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 04</span>
                 <div class="card-title">Лабораторная работа №4</div>
             </div>
             <div class="actions">
-                <a href="lab4.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab4.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab4.py" download="lab4.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab4.html" class="btn btn-html">Отчет</a>
+                <a href="lab4.py" download="lab4.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 5 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 05</span>
                 <div class="card-title">Лабораторная работа №5</div>
             </div>
             <div class="actions">
-                <a href="lab5.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab5.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab5.py" download="lab5.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab5.html" class="btn btn-html">Отчет</a>
+                <a href="lab5.py" download="lab5.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 6 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 06</span>
                 <div class="card-title">Лабораторная работа №6</div>
             </div>
             <div class="actions">
-                <a href="lab6.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab6.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab6.py" download="lab6.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab6.html" class="btn btn-html">Отчет</a>
+                <a href="lab6.py" download="lab6.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 7 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 07</span>
                 <div class="card-title">Лабораторная работа №7</div>
             </div>
             <div class="actions">
-                <a href="lab7.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab7.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab7.py" download="lab7.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab7.html" class="btn btn-html">Отчет</a>
+                <a href="lab7.py" download="lab7.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
 
-        <!-- Лабораторная 8 -->
         <div class="card">
             <div>
                 <span class="lab-num">LAB 08</span>
                 <div class="card-title">Лабораторная работа №8</div>
             </div>
             <div class="actions">
-                <a href="lab8.html" class="btn btn-html">Открыть отчет</a>
-                <div class="py-group">
-                    <a href="lab8.py" target="_blank" class="btn btn-py-view">👁 Код .py</a>
-                    <a href="lab8.py" download="lab8.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
-                </div>
+                <a href="lab8.html" class="btn btn-html">Отчет</a>
+                <a href="lab8.py" download="lab8.py" class="btn btn-py">⬇ Скачать .py</a>
             </div>
         </div>
     </main>
