@@ -2,19 +2,234 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Лабораторные работы</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторные работы — ДИССМ21</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --card-hover: #334155;
+            --accent: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 960px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 24px;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background-color: var(--card-hover);
+            border-color: var(--accent);
+            box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.2);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+
+        .lab-num {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            font-family: monospace;
+        }
+
+        .arrow {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            transition: transform 0.25s ease, color 0.25s ease;
+        }
+
+        .card:hover .arrow {
+            transform: translateX(4px);
+            color: var(--accent);
+        }
+
+        .card-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .card-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        footer {
+            margin-top: auto;
+            padding-top: 50px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+    </style>
 </head>
 <body>
-    <h1> Лабораторные работы ДИССМ21 </h1>
-    <ul>
-        <li><a href="lab1.html">Лабораторная работа №1</a></li>
-        <li><a href="lab2.html">Лабораторная работа №2</a></li>
-        <li><a href="lab3.html">Лабораторная работа №3</a></li>
-        <li><a href="lab4.html">Лабораторная работа №4</a></li>
-        <li><a href="lab5.html">Лабораторная работа №5</a></li>
-        <li><a href="lab6.html">Лабораторная работа №6</a></li>
-        <li><a href="lab7.html">Лабораторная работа №7</a></li>
-        <li><a href="lab8.html">Лабораторная работа №8</a></li>
-    </ul>
+
+    <header>
+        <div class="badge">ГРУППА ДИССМ21</div>
+        <h1>Лабораторные работы</h1>
+    </header>
+
+    <main class="grid">
+        <a href="lab1.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">01</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №1</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab2.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">02</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №2</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab3.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">03</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №3</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab4.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">04</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №4</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab5.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">05</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №5</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab6.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">06</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №6</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab7.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">07</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №7</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+
+        <a href="lab8.html" class="card">
+            <div class="card-header">
+                <span class="lab-num">08</span>
+                <span class="arrow">→</span>
+            </div>
+            <div>
+                <div class="card-title">Лабораторная работа №8</div>
+                <div class="card-desc">Открыть отчет и код решения</div>
+            </div>
+        </a>
+    </main>
+
+    <footer>
+        Автоматизация • 2026
+    </footer>
+
 </body>
 </html>
+
