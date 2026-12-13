@@ -8,8 +8,9 @@
         :root {
             --bg-color: #0f172a;
             --card-bg: #1e293b;
-            --card-hover: #334155;
+            --card-border: rgba(255, 255, 255, 0.08);
             --accent: #38bdf8;
+            --py-color: #facc15;
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
         }
@@ -52,73 +53,106 @@
         h1 {
             font-size: 2.2rem;
             font-weight: 700;
-            letter-spacing: -0.5px;
         }
 
         .grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 20px;
             width: 100%;
-            max-width: 960px;
+            max-width: 1000px;
         }
 
         .card {
             background-color: var(--card-bg);
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--card-border);
             border-radius: 14px;
             padding: 24px;
-            text-decoration: none;
-            color: inherit;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-            position: relative;
-            overflow: hidden;
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
 
         .card:hover {
-            transform: translateY(-5px);
-            background-color: var(--card-hover);
-            border-color: var(--accent);
-            box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.2);
-        }
-
-        .card-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 16px;
+            transform: translateY(-4px);
+            border-color: rgba(56, 189, 248, 0.4);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
         }
 
         .lab-num {
-            font-size: 1.5rem;
+            font-size: 1.4rem;
             font-weight: 800;
             color: var(--accent);
             font-family: monospace;
-        }
-
-        .arrow {
-            color: var(--text-muted);
-            font-size: 1.2rem;
-            transition: transform 0.25s ease, color 0.25s ease;
-        }
-
-        .card:hover .arrow {
-            transform: translateX(4px);
-            color: var(--accent);
+            margin-bottom: 10px;
+            display: block;
         }
 
         .card-title {
             font-size: 1.15rem;
             font-weight: 600;
-            margin-bottom: 6px;
+            margin-bottom: 22px;
         }
 
-        .card-desc {
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            text-decoration: none;
             font-size: 0.9rem;
-            color: var(--text-muted);
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .btn-html {
+            background-color: var(--accent);
+            color: #0f172a;
+        }
+
+        .btn-html:hover {
+            background-color: #7dd3fc;
+        }
+
+        .py-group {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn-py-view {
+            flex: 1;
+            background-color: rgba(250, 204, 21, 0.12);
+            color: var(--py-color);
+            border: 1px solid rgba(250, 204, 21, 0.3);
+        }
+
+        .btn-py-view:hover {
+            background-color: rgba(250, 204, 21, 0.22);
+        }
+
+        .btn-py-dl {
+            background-color: rgba(255, 255, 255, 0.06);
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 10px 14px;
+        }
+
+        .btn-py-dl:hover {
+            background-color: rgba(255, 255, 255, 0.14);
         }
 
         footer {
@@ -137,93 +171,125 @@
     </header>
 
     <main class="grid">
-        <a href="lab1.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">01</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 1 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 01</span>
                 <div class="card-title">Лабораторная работа №1</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab1.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab1.py" download="lab1.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab2.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">02</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 2 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 02</span>
                 <div class="card-title">Лабораторная работа №2</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab2.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab2.py" download="lab2.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab3.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">03</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 3 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 03</span>
                 <div class="card-title">Лабораторная работа №3</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab3.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab3.py" download="lab3.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab4.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">04</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 4 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 04</span>
                 <div class="card-title">Лабораторная работа №4</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab4.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab4.py" download="lab4.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab5.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">05</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 5 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 05</span>
                 <div class="card-title">Лабораторная работа №5</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab5.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab5.py" download="lab5.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab6.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">06</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 6 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 06</span>
                 <div class="card-title">Лабораторная работа №6</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab6.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab6.py" download="lab6.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab7.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">07</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 7 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 07</span>
                 <div class="card-title">Лабораторная работа №7</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab7.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab7.py" download="lab7.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
 
-        <a href="lab8.html" class="card">
-            <div class="card-header">
-                <span class="lab-num">08</span>
-                <span class="arrow">→</span>
-            </div>
+        <!-- Лабораторная 8 -->
+        <div class="card">
             <div>
+                <span class="lab-num">LAB 08</span>
                 <div class="card-title">Лабораторная работа №8</div>
-                <div class="card-desc">Открыть отчет и код решения</div>
             </div>
-        </a>
+            <div class="actions">
+                <a href="lab8.html" class="btn btn-html">Открыть отчет</a>
+                <div class="py-group">
+                    <a href="https://github.com" target="_blank" class="btn btn-py-view">👁 Код .py</a>
+                    <a href="lab8.py" download="lab8.py" class="btn btn-py-dl" title="Скачать файл">⬇</a>
+                </div>
+            </div>
+        </div>
     </main>
 
     <footer>
@@ -232,4 +298,3 @@
 
 </body>
 </html>
-
